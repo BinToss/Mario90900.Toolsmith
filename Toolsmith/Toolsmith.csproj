@@ -8,22 +8,22 @@
   </PropertyGroup>
 
   <ItemGroup>
-	<Reference Include="canjewelry">
-		<HintPath>..\..\Other Mod's DLLs for Integration Purposes\CANJewelry\canjewelry.dll</HintPath>
-		<Private>false</Private>
-	</Reference>
-	<Reference Include="ItemRarity">
-		<HintPath>..\..\Other Mod's DLLs for Integration Purposes\ItemRarity\ItemRarity.dll</HintPath>
-		<Private>false</Private>
-	</Reference>
-	<Reference Include="ScientificSmithy">
-		<HintPath>..\..\Other Mod's DLLs for Integration Purposes\ScientificSmithy\ScientificSmithy.dll</HintPath>
-		<Private>False</Private>
-	</Reference>
-	<Reference Include="SmithingPlus">
-		<HintPath>..\..\Other Mod's DLLs for Integration Purposes\SmithingPlus\SmithingPlus.dll</HintPath>
-		<Private>false</Private>
-	</Reference>
+    <Reference Include="canjewelry">
+      <HintPath>..\..\Other Mod's DLLs for Integration Purposes\CANJewelry\canjewelry.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ItemRarity">
+      <HintPath>..\..\Other Mod's DLLs for Integration Purposes\ItemRarity\ItemRarity.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ScientificSmithy">
+      <HintPath>..\..\Other Mod's DLLs for Integration Purposes\ScientificSmithy\ScientificSmithy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SmithingPlus">
+      <HintPath>..\..\Other Mod's DLLs for Integration Purposes\SmithingPlus\SmithingPlus.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
     <Reference Include="VintagestoryAPI">
       <HintPath>$(VINTAGE_STORY)/VintagestoryAPI.dll</HintPath>
       <Private>false</Private>
@@ -66,12 +66,12 @@
     </Reference>
   </ItemGroup>
 
-<ItemGroup>
-  <Content Include="assets\**">
+  <ItemGroup>
+    <Content Include="assets\**">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-  </Content>
-  <Content Include="modinfo.json">
+    </Content>
+    <Content Include="modinfo.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-  </Content>
-</ItemGroup>
+    </Content>
+  </ItemGroup>
 </Project>
