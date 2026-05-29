@@ -8,48 +8,34 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Reference Include="canjewelry" Private="false">
-      <HintPath>..\..\Other Mod's DLLs for Integration Purposes\CANJewelry\canjewelry.dll</HintPath>
-    </Reference>
-    <Reference Include="ItemRarity" Private="false">
-      <HintPath>..\..\Other Mod's DLLs for Integration Purposes\ItemRarity\ItemRarity.dll</HintPath>
-    </Reference>
-    <Reference Include="ScientificSmithy" Private="false">
-      <HintPath>..\..\Other Mod's DLLs for Integration Purposes\ScientificSmithy\ScientificSmithy.dll</HintPath>
-    </Reference>
-    <Reference Include="SmithingPlus" Private="false">
-      <HintPath>..\..\Other Mod's DLLs for Integration Purposes\SmithingPlus\SmithingPlus.dll</HintPath>
-    </Reference>
-    <Reference Include="VintagestoryAPI" Private="false">
-      <HintPath>$(VINTAGE_STORY)/VintagestoryAPI.dll</HintPath>
-    </Reference>
-    <Reference Include="VSSurvivalMod" Private="false">
-      <HintPath>$(VINTAGE_STORY)/Mods/VSSurvivalMod.dll</HintPath>
-    </Reference>
-    <Reference Include="VSEssentials" Private="false">
-      <HintPath>$(VINTAGE_STORY)/Mods/VSEssentials.dll</HintPath>
-    </Reference>
-    <Reference Include="VSCreativeMod" Private="false">
-      <HintPath>$(VINTAGE_STORY)/Mods/VSCreativeMod.dll</HintPath>
-    </Reference>
-    <Reference Include="Newtonsoft.Json" Private="false">
-      <HintPath>$(VINTAGE_STORY)/Lib/Newtonsoft.Json.dll</HintPath>
-    </Reference>
-    <Reference Include="0Harmony" Private="false">
-      <HintPath>$(VINTAGE_STORY)/Lib/0Harmony.dll</HintPath>
-    </Reference>
-    <Reference Include="VintagestoryLib" Private="false">
-      <HintPath>$(VINTAGE_STORY)/VintagestoryLib.dll</HintPath>
-    </Reference>
-    <Reference Include="protobuf-net" Private="false">
-      <HintPath>$(VINTAGE_STORY)/Lib/protobuf-net.dll</HintPath>
-    </Reference>
-    <Reference Include="cairo-sharp" Private="false">
-      <HintPath>$(VINTAGE_STORY)/Lib/cairo-sharp.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Data.Sqlite" Private="false">
-      <HintPath>$(VINTAGE_STORY)/Lib/Microsoft.Data.Sqlite.dll</HintPath>
-    </Reference>
+    <Reference Include="canjewelry" Private="false"
+      HintPath="..\..\Other Mod's DLLs for Integration Purposes\CANJewelry\canjewelry.dll" />
+    <Reference Include="ItemRarity" Private="false"
+      HintPath="..\..\Other Mod's DLLs for Integration Purposes\ItemRarity\ItemRarity.dll" />
+    <Reference Include="ScientificSmithy" Private="false"
+      HintPath="..\..\Other Mod's DLLs for Integration Purposes\ScientificSmithy\ScientificSmithy.dll" />
+    <Reference Include="SmithingPlus" Private="false"
+      HintPath="..\..\Other Mod's DLLs for Integration Purposes\SmithingPlus\SmithingPlus.dll" />
+    <Reference Include="VintagestoryAPI" Private="false"
+      HintPath="$(VINTAGE_STORY)/VintagestoryAPI.dll" />
+    <Reference Include="VSSurvivalMod" Private="false"
+      HintPath="$(VINTAGE_STORY)/Mods/VSSurvivalMod.dll" />
+    <Reference Include="VSEssentials" Private="false"
+      HintPath="$(VINTAGE_STORY)/Mods/VSEssentials.dll" />
+    <Reference Include="VSCreativeMod" Private="false"
+      HintPath="$(VINTAGE_STORY)/Mods/VSCreativeMod.dll" />
+    <Reference Include="Newtonsoft.Json" Private="false"
+      HintPath="$(VINTAGE_STORY)/Lib/Newtonsoft.Json.dll" />
+    <Reference Include="0Harmony" Private="false"
+      HintPath="$(VINTAGE_STORY)/Lib/0Harmony.dll" />
+    <Reference Include="VintagestoryLib" Private="false"
+      HintPath="$(VINTAGE_STORY)/VintagestoryLib.dll" />
+    <Reference Include="protobuf-net" Private="false"
+      HintPath="$(VINTAGE_STORY)/Lib/protobuf-net.dll" />
+    <Reference Include="cairo-sharp" Private="false"
+      HintPath="$(VINTAGE_STORY)/Lib/cairo-sharp.dll" />
+    <Reference Include="Microsoft.Data.Sqlite" Private="false"
+      HintPath="$(VINTAGE_STORY)/Lib/Microsoft.Data.Sqlite.dll" />
   </ItemGroup>
 
   <ItemGroup>
